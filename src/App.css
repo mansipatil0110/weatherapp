@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #2b1055, #7597de);
+    min-height: 100vh;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+    color: #ffffff;
+}
+
+.MuiTypography-root {
+    color: inherit;
+}
+
+.MuiTextField-root {
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+.MuiButton-root {
+    background: linear-gradient(135deg, #a855f7, #ec4899) !important;
+    color: white !important;
+    border-radius: 10px !important;
+}
+
+.MuiButton-root:hover {
+    background: linear-gradient(135deg, #9333ea, #db2777) !important;
+}
+
+.MuiCard-root {
+    background: linear-gradient(135deg, #ffffff, #f3e8ff) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2) !important;
+}
+
+.MuiCardContent-root {
+    color: #2b1055;
+}
+
+.MuiCardContent-root .MuiTypography-root {
+    color: #2b1055;
+}
+
+@media (max-width: 600px) {
+    .MuiContainer-root {
+        padding: 16px;
+    }
+}
